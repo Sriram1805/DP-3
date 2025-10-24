@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Routine Checker</title>
+  <link rel="stylesheet" href="./RC.css" />
+</head>
+<body>
+  <button id="back-btn" onclick="history.back()">← Back</button>
+  <h1>Routine Checker ✅</h1>
+
+  <div class="app-grid">
+    <div class="app-card" style="cursor: default;">
+      <h2>Your Daily Routine</h2>
+
+      <div class="input-section">
+        <input type="time" id="timeInput" />
+        <input type="text" id="taskInput" placeholder="Enter a task..." />
+        <button class="timer-btn" onclick="addTask()">➕ Add</button>
+      </div>
+
+      <ul id="taskList" class="task-list"></ul>
+    </div>
+  </div>
+
+  <script src="./RC.js"></script>
+</body>
+</html>

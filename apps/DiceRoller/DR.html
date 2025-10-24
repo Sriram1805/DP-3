@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dice Duel</title>
+  <link rel="stylesheet" href="./DR.css" />
+</head>
+<body>
+  <button id="back-btn" onclick="history.back()">← Back</button>
+  
+  <div class="container">
+    <h1>Dice Duel</h1>
+
+    <div class="player-inputs">
+      <input type="text" id="player1" placeholder="Player 1 Name" />
+      <input type="text" id="player2" placeholder="Player 2 Name" />
+    </div>
+
+    <div class="dice-area">
+      <div class="dice-box">
+        <p id="name1">Player 1</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Alea_1.png" id="dice1" alt="Dice 1" width="100" />
+      </div>
+      <div class="dice-box">
+        <p id="name2">Player 2</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Alea_1.png" id="dice2" alt="Dice 2" width="100" />
+      </div>
+    </div>
+
+    <br>
+    <button onclick="rollDice()">Roll Dice</button>
+    <p id="result-text"></p>
+  </div>
+
+  <script src="./DR.js"></script>
+</body>
+</html>

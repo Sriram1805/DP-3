@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Text Converter</title>
+  <link rel="stylesheet" href="./static/TC.css" />
+</head>
+<body>
+  <button class="back-btn" onclick="history.back()">← Back</button>
+
+  <div class="container">
+    <h1>📝 Text Converter</h1>
+
+    <!-- Image Upload Form -->
+    <form method="POST" enctype="multipart/form-data" id="uploadForm">
+      <label for="image" class="custom-file-upload">
+        📁 Choose Image
+      </label>
+      <input id="image" type="file" name="image" accept="image/*" required />
+      <button type="submit">Extract Text from Image</button>
+    </form>
+
+    <!-- Textarea showing extracted text -->
+    <textarea id="inputText" placeholder="Extracted text will appear here...">{{ text }}</textarea>
+
+    <!-- Existing buttons for text manipulation -->
+    <div class="buttons">
+      <button type="button" onclick="convertToUpper()">UPPERCASE</button>
+      <button type="button" onclick="convertToLower()">lowercase</button>
+      <button type="button" onclick="convertToTitle()">Title Case</button>
+      <button type="button" onclick="removeSpaces()">Remove Extra Spaces</button>
+      <button type="button" onclick="copyText()">📋 Copy</button>
+    </div>
+  </div>
+
+  <script src="./static/TC.js"></script>
+</body>
+</html>

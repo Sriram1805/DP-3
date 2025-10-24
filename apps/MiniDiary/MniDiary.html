@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mini Diary</title>
+  <link rel="stylesheet" href="./MniDiary.css" />
+</head>
+<body>
+  <button class="back-btn" onclick="history.back()">← Back</button>
+
+  <div class="diary-container">
+    <h1>📔 My Mini Diary</h1>
+    <textarea id="diaryInput" placeholder="Write something..."></textarea>
+    <button id="saveBtn">Add Note</button>
+    <div id="entriesList"></div>
+  </div>
+
+  <!-- Modal for viewing/editing full diary entry -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal" class="close-btn">&times;</span>
+      <textarea id="modalText" readonly></textarea>
+      <div id="modalTimestamp" class="timestamp"></div>
+      <div class="modal-btn-group">
+        <button id="editBtn">Edit</button>
+        <button id="saveEditBtn" style="display:none;">Save Changes</button>
+        <button id="deleteModalBtn">Delete</button>
+      </div>
+      <button id="downloadBtn" class="download-btn">Download Note</button>
+    </div>
+  </div>
+
+  <script src="./MniDiary.js"></script>
+</body>
+</html>

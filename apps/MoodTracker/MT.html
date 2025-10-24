@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mood Tracker</title>
+  <link rel="stylesheet" href="./MT.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <button id="back-btn" onclick="history.back()">← Back</button>
+      <h1>😊 Mood Tracker</h1>
+      <p class="subtitle">Track how you feel and review your mood trends</p>
+    </header>
+
+    <main>
+      <section id="mood-selector">
+        <h2>How are you feeling today?</h2>
+        <div class="mood-buttons">
+          <button class="mood-btn" onclick="selectMood('😊', 'Happy')">😊</button>
+          <button class="mood-btn" onclick="selectMood('😐', 'Neutral')">😐</button>
+          <button class="mood-btn" onclick="selectMood('😔', 'Sad')">😔</button>
+          <button class="mood-btn" onclick="selectMood('😡', 'Angry')">😡</button>
+          <button class="mood-btn" onclick="selectMood('😴', 'Tired')">😴</button>
+        </div>
+
+        <input type="text" id="moodNote" placeholder="Optional note..." />
+        <button id="saveMoodBtn" onclick="saveMood()">💾 Save Mood</button>
+      </section>
+
+      <section id="history">
+        <div class="history-header">
+          <h2>Mood History</h2>
+          <button id="exportExcelBtn">Download Excel</button>
+        </div>
+        <ul id="moodList"></ul>
+      </section>
+
+      <section id="overview">
+        <h2>Mood Overview</h2>
+        <div id="moodSummary"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./MT.js"></script>
+</body>
+</html>

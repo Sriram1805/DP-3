@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="todo.css" />
+</head>
+<body>
+  <button id="back-btn" onclick="history.back()">← Back</button>
+
+  <div id="modal-content">
+    <h2>📋 My To-Do List</h2>
+    <div class="input-group">
+      <input type="text" id="taskInput" placeholder="Enter your task..." />
+      <input type="time" id="taskTime" />
+      <button id="addTaskBtn">Add</button>
+    </div>
+    <ul id="taskList"></ul>
+
+    <div class="action-buttons">
+      <button onclick="clearCompletedTasks()">Clear Completed</button>
+      <button onclick="clearAllTasks()">Clear All</button>
+    </div>
+  </div>
+
+  <script src="todo.js"></script>
+</body>
+</html>

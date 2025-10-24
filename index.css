@@ -1,0 +1,167 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(145deg, #0f0c29, #302b63, #24243e);
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+#fullscreen-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 12, 41, 0.95);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  z-index: 999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  transition: opacity 0.4s ease;
+  opacity: 1;
+}
+
+#fullscreen-modal.hidden {
+  display: none;
+  opacity: 0;
+}
+
+#modal-content {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 30px;
+  border-radius: 20px;
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+  color: white;
+  box-shadow: 0 12px 45px rgba(0, 255, 255, 0.3);
+}
+
+#modal-content h2 {
+  font-size: 2rem;
+  color: #00f2ff;
+}
+
+#back-btn {
+  position: absolute;
+  top: 20px;
+  left: 30px;
+  font-size: 1.1rem;
+  padding: 10px 20px;
+  background-color: rgba(0, 255, 255, 0.2);
+  border: 1px solid #00f2ff;
+  border-radius: 10px;
+  color: #00f2ff;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#back-btn:hover {
+  background-color: rgba(0, 255, 255, 0.4);
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 40px;
+  text-align: center;
+  text-shadow: 0 0 10px #00f2ff;
+}
+
+.app-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.app-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 30px;
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+  text-align: center;
+}
+
+.app-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 45px rgba(0, 255, 255, 0.3);
+}
+
+.app-card h2 {
+  font-size: 1.5rem;
+  margin: 0;
+  color: #00f2ff;
+}
+
+.app-card:active {
+  transform: scale(0.98);
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2rem;
+  }
+  .app-card {
+    padding: 20px;
+  }
+}
+html,
+body {
+  overflow-x: hidden;
+}
+.bubble-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none; /* Prevent interfering with other UI */
+  z-index: 0;
+}
+
+.bubble {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(5px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: white;
+  transition: all 0.3s ease;
+  user-select: none;
+  pointer-events: auto;
+}
+
+.bubble::after {
+  content: attr(data-label);
+  display: none;
+  font-size: 0.9rem;
+  color: white;
+  padding: 5px;
+  text-align: center;
+}
+
+.bubble:hover {
+  font-size: 0;
+}
+
+.bubble:hover::after {
+  display: block;
+  font-size: 1rem;
+}

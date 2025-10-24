@@ -1,0 +1,99 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(145deg, #0f0c29, #302b63, #24243e);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.37);
+  text-align: center;
+  width: 90%;
+  max-width: 600px;
+  backdrop-filter: blur(10px);
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: none;
+  margin-bottom: 15px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #5d50c6;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background-color: #7e6af0;
+}
+
+.bookmark-list {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.bookmark-item {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 10px 15px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bookmark-item a {
+  color: #00ffe7;
+  text-decoration: none;
+  word-break: break-all;
+}
+
+.bookmark-item button {
+  background-color: #ff4d4d;
+  font-size: 0.8rem;
+  padding: 5px 10px;
+}
+
+#back-btn {
+  position: absolute;
+  top: 20px;
+  left: 30px;
+  font-size: 1rem;
+  padding: 8px 16px;
+  background-color: rgba(0, 255, 255, 0.2);
+  border: 1px solid #00f2ff;
+  border-radius: 10px;
+  color: #00f2ff;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#back-btn:hover {
+  background-color: rgba(0, 255, 255, 0.4);
+}

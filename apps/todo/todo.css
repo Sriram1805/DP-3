@@ -1,0 +1,215 @@
+/* Reset & layout */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(145deg, #0f0c29, #302b63, #24243e);
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  overflow-x: hidden;
+}
+
+#back-btn {
+  position: absolute;
+  top: 20px;
+  left: 30px;
+  font-size: 1.1rem;
+  padding: 10px 20px;
+  background-color: rgba(0, 255, 255, 0.2);
+  border: 1px solid #00f2ff;
+  border-radius: 10px;
+  color: #00f2ff;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#back-btn:hover {
+  background-color: rgba(0, 255, 255, 0.4);
+}
+
+#modal-content {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 30px;
+  border-radius: 20px;
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+  color: white;
+  box-shadow: 0 12px 45px rgba(0, 255, 255, 0.3);
+}
+
+h2 {
+  font-size: 2rem;
+  color: #00f2ff;
+  margin-bottom: 20px;
+  text-shadow: 0 0 10px #00f2ff;
+}
+
+.input-group {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 30px 0;
+  flex-wrap: wrap;
+}
+
+.input-group input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  width: 60%;
+  font-size: 1rem;
+  outline: none;
+}
+
+.input-group input[type="time"] {
+  width: auto;
+}
+
+.input-group button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  background-color: #00f2ff;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.input-group button:hover {
+  background-color: #0ff;
+}
+
+#taskList {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  text-align: left;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#taskList li {
+  background-color: rgba(255, 255, 255, 0.08);
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  border-left: 5px solid #00f2ff;
+  word-wrap: break-word;
+  box-shadow: 0 2px 8px rgba(0, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#taskList li button {
+  background-color: transparent;
+  border: none;
+  color: #ff4c4c;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+#taskList li button:hover {
+  color: #00f2ff;
+}
+
+.action-buttons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.action-buttons button {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.action-buttons button:first-child {
+  background-color: #00f2ff;
+  color: #000;
+}
+
+.action-buttons button:last-child {
+  background-color: #00f2ff;
+  color: #000;
+}
+
+.action-buttons button:hover {
+  opacity: 0.8;
+}
+
+@media (max-width: 600px) {
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  #back-btn {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    width: auto;
+    padding: 10px 15px;
+    font-size: 1rem;
+    z-index: 1000;
+  }
+
+  #modal-content {
+    padding-top: 60px; /* space for back button */
+  }
+
+  .input-group {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    width: 100%;
+  }
+
+  .input-group input[type="text"],
+  .input-group input[type="time"] {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    border-radius: 8px;
+  }
+
+  #addTaskBtn {
+    width: 60%;
+    align-self: center;
+    padding: 12px;
+    font-size: 1rem;
+    border-radius: 8px;
+  }
+
+  .action-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 20px;
+    width: 100%;
+  }
+
+  .action-buttons button {
+    flex: 1;
+    padding: 12px;
+    font-size: 1rem;
+    border-radius: 8px;
+  }
+
+  #taskList li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}

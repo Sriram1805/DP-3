@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Custom Alarm</title>
+  <link rel="stylesheet" href="CA.css" />
+</head>
+
+<body>
+  <button id="back-btn" onclick="history.back()">← Back</button>
+  <h1>⏰ Custom Alarm</h1>
+
+  <!-- Current Time Display -->
+  <div id="current-time-display">
+    Current Time: <span id="current-time">--:--:--</span>
+  </div>
+
+  <div id="modal-content">
+    <h2 class="size">Add New Alarm</h2>
+    <input type="time" id="alarmTime" step="60" />
+    <button onclick="addAlarm()" class="add-alarm-btn">Add Alarm</button>
+
+    <div id="your-alarms-section" style="display: none;">
+      <h2 style="margin-top: 30px;">Your Alarms</h2>
+      <ul id="alarmList"></ul>
+    </div>
+
+    <button id="stopAlarmBtn" style="display: none;">Stop Alarm</button>
+  </div>
+
+  <audio id="alarmSound" preload="auto">
+    <source src="https://actions.google.com/sounds/v1/alarms/alarm_clock.ogg" type="audio/ogg" />
+  </audio>
+  <script src="CA.js"></script>
+</body>
+
+</html>

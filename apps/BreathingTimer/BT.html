@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Breathing Timer</title>
+  <link rel="stylesheet" href="./BT.css" />
+</head>
+<body>
+  <button id="back-btn" onclick="history.back()">← Back</button>
+
+  <div class="container">
+    <h1>Breathing Timer</h1>
+
+    <div class="mode-select">
+      <button onclick="setMode(4000)">Easy</button>
+      <button onclick="setMode(6000)">Normal</button>
+      <button onclick="setMode(8000)">Hard</button>
+      <input type="number" id="customTime" placeholder="Custom (ms)">
+      <button onclick="setCustomMode()">Set</button>
+    </div>
+
+    <div class="circle-wrapper">
+      <svg class="progress-ring" width="220" height="220">
+        <circle class="ring-bg" cx="110" cy="110" r="100"/>
+        <circle class="ring" cx="110" cy="110" r="100"/>
+      </svg>
+      <div class="text" id="breathText">Ready?</div>
+    </div>
+
+    <button id="startBtn" onclick="startBreathing()">Start</button>
+  </div>
+
+  <script src="./BT.js"></script>
+</body>
+</html>
